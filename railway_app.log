@@ -1,0 +1,188 @@
+2025-12-03 01:42:03,260 - INFO - Попытка подключения к базе данных...
+2025-12-03 01:42:03,317 - ERROR - Ошибка подключения к БД: connection to server at "127.0.0.1", port 5433 failed: FATAL:  password authentication failed for user "postgres"
+connection to server at "127.0.0.1", port 5433 failed: FATAL:  password authentication failed for user "postgres"
+
+2025-12-03 01:42:03,375 - ERROR - Проверьте:
+2025-12-03 01:42:03,377 - ERROR - 1. Виртуальная машина запущена
+2025-12-03 01:42:03,379 - ERROR - 2. Проброс портов настроен (127.0.0.1:5433 -> VM:5432)
+2025-12-03 01:42:03,382 - ERROR - 3. PostgreSQL запущен на виртуальной машине
+2025-12-03 01:42:03,391 - ERROR - 4. Пользователь/пароль: postgres/password
+2025-12-03 03:02:53,482 - INFO - Попытка подключения к базе данных...
+2025-12-03 03:02:53,511 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 03:02:53,515 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 03:02:53,515 - INFO - Подключение к БД успешно установлено
+2025-12-03 03:02:53,602 - ERROR - Ошибка запроса: relation "stations" does not exist
+LINE 1: SELECT * FROM stations
+                      ^
+
+2025-12-03 03:02:53,602 - ERROR - Ошибка загрузки данных: relation "stations" does not exist
+LINE 1: SELECT * FROM stations
+                      ^
+
+2025-12-03 03:03:02,161 - ERROR - Ошибка запроса: relation "train_types" does not exist
+LINE 1: SELECT * FROM train_types
+                      ^
+
+2025-12-03 03:03:02,161 - ERROR - Ошибка загрузки данных: relation "train_types" does not exist
+LINE 1: SELECT * FROM train_types
+                      ^
+
+2025-12-03 03:03:03,509 - ERROR - Ошибка запроса: relation "trains" does not exist
+LINE 1: SELECT * FROM trains
+                      ^
+
+2025-12-03 03:03:03,509 - ERROR - Ошибка загрузки данных: relation "trains" does not exist
+LINE 1: SELECT * FROM trains
+                      ^
+
+2025-12-03 03:03:04,116 - ERROR - Ошибка запроса: relation "brigades" does not exist
+LINE 1: SELECT * FROM brigades
+                      ^
+
+2025-12-03 03:03:04,116 - ERROR - Ошибка загрузки данных: relation "brigades" does not exist
+LINE 1: SELECT * FROM brigades
+                      ^
+
+2025-12-03 03:03:04,550 - ERROR - Ошибка запроса: relation "positions" does not exist
+LINE 1: SELECT * FROM positions
+                      ^
+
+2025-12-03 03:03:04,550 - ERROR - Ошибка загрузки данных: relation "positions" does not exist
+LINE 1: SELECT * FROM positions
+                      ^
+
+2025-12-03 03:03:04,969 - ERROR - Ошибка запроса: relation "staff" does not exist
+LINE 1: SELECT * FROM staff
+                      ^
+
+2025-12-03 03:03:04,970 - ERROR - Ошибка загрузки данных: relation "staff" does not exist
+LINE 1: SELECT * FROM staff
+                      ^
+
+2025-12-03 03:03:05,330 - ERROR - Ошибка запроса: relation "routes" does not exist
+LINE 1: SELECT * FROM routes
+                      ^
+
+2025-12-03 03:03:05,330 - ERROR - Ошибка загрузки данных: relation "routes" does not exist
+LINE 1: SELECT * FROM routes
+                      ^
+
+2025-12-03 03:03:05,644 - ERROR - Ошибка запроса: relation "route_data" does not exist
+LINE 1: SELECT * FROM route_data
+                      ^
+
+2025-12-03 03:03:05,644 - ERROR - Ошибка загрузки данных: relation "route_data" does not exist
+LINE 1: SELECT * FROM route_data
+                      ^
+
+2025-12-03 03:03:05,907 - ERROR - Ошибка запуска приложения: name 'QGroupBox' is not defined
+2025-12-03 03:03:06,177 - INFO - Соединение с БД закрыто
+2025-12-03 03:06:41,350 - INFO - Попытка подключения к базе данных...
+2025-12-03 03:06:41,381 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 03:06:41,386 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 03:06:41,386 - INFO - Подключение к БД успешно установлено
+2025-12-03 03:06:41,417 - ERROR - Ошибка запроса: relation "stations" does not exist
+LINE 1: SELECT * FROM stations
+                      ^
+
+2025-12-03 03:06:41,418 - ERROR - Ошибка загрузки данных: relation "stations" does not exist
+LINE 1: SELECT * FROM stations
+                      ^
+
+2025-12-03 03:06:42,948 - ERROR - Ошибка запроса: relation "train_types" does not exist
+LINE 1: SELECT * FROM train_types
+                      ^
+
+2025-12-03 03:06:42,948 - ERROR - Ошибка загрузки данных: relation "train_types" does not exist
+LINE 1: SELECT * FROM train_types
+                      ^
+
+2025-12-03 03:06:43,443 - ERROR - Ошибка запроса: relation "trains" does not exist
+LINE 1: SELECT * FROM trains
+                      ^
+
+2025-12-03 03:06:43,443 - ERROR - Ошибка загрузки данных: relation "trains" does not exist
+LINE 1: SELECT * FROM trains
+                      ^
+
+2025-12-03 03:06:43,904 - ERROR - Ошибка запроса: relation "brigades" does not exist
+LINE 1: SELECT * FROM brigades
+                      ^
+
+2025-12-03 03:06:43,905 - ERROR - Ошибка загрузки данных: relation "brigades" does not exist
+LINE 1: SELECT * FROM brigades
+                      ^
+
+2025-12-03 03:06:44,370 - ERROR - Ошибка запроса: relation "positions" does not exist
+LINE 1: SELECT * FROM positions
+                      ^
+
+2025-12-03 03:06:44,370 - ERROR - Ошибка загрузки данных: relation "positions" does not exist
+LINE 1: SELECT * FROM positions
+                      ^
+
+2025-12-03 03:06:44,809 - ERROR - Ошибка запроса: relation "staff" does not exist
+LINE 1: SELECT * FROM staff
+                      ^
+
+2025-12-03 03:06:44,810 - ERROR - Ошибка загрузки данных: relation "staff" does not exist
+LINE 1: SELECT * FROM staff
+                      ^
+
+2025-12-03 03:06:45,277 - ERROR - Ошибка запроса: relation "routes" does not exist
+LINE 1: SELECT * FROM routes
+                      ^
+
+2025-12-03 03:06:45,278 - ERROR - Ошибка загрузки данных: relation "routes" does not exist
+LINE 1: SELECT * FROM routes
+                      ^
+
+2025-12-03 03:06:45,737 - ERROR - Ошибка запроса: relation "route_data" does not exist
+LINE 1: SELECT * FROM route_data
+                      ^
+
+2025-12-03 03:06:45,738 - ERROR - Ошибка загрузки данных: relation "route_data" does not exist
+LINE 1: SELECT * FROM route_data
+                      ^
+
+2025-12-03 03:06:46,151 - ERROR - Ошибка запуска приложения: name 'QGroupBox' is not defined
+2025-12-03 03:06:46,610 - INFO - Соединение с БД закрыто
+2025-12-03 13:06:26,718 - INFO - Попытка подключения к базе данных...
+2025-12-03 13:06:26,746 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 13:06:26,750 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 13:06:26,751 - INFO - Подключение к БД успешно установлено
+2025-12-03 13:11:18,514 - INFO - Попытка подключения к базе данных...
+2025-12-03 13:11:18,546 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 13:11:18,552 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 13:11:18,552 - INFO - Подключение к БД успешно установлено
+2025-12-03 13:16:00,966 - INFO - Попытка подключения к базе данных...
+2025-12-03 13:16:00,995 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 13:16:01,000 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 13:16:01,000 - INFO - Подключение к БД успешно установлено
+2025-12-03 13:16:59,884 - ERROR - Ошибка формирования отчета: 'ReportsWidget' object has no attribute 'generate_brigade_movement_report'
+2025-12-03 13:18:04,153 - ERROR - Ошибка формирования отчета: 'ReportsWidget' object has no attribute 'generate_brigade_movement_report'
+2025-12-03 13:24:26,197 - INFO - Соединение с БД закрыто
+2025-12-03 13:24:37,033 - INFO - Попытка подключения к базе данных...
+2025-12-03 13:24:37,064 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 13:24:37,071 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 13:24:37,072 - INFO - Подключение к БД успешно установлено
+2025-12-03 13:33:35,633 - INFO - Соединение с БД закрыто
+2025-12-03 13:33:47,261 - INFO - Попытка подключения к базе данных...
+2025-12-03 13:33:47,291 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 13:33:47,294 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 13:33:47,295 - INFO - Подключение к БД успешно установлено
+2025-12-03 13:41:25,947 - INFO - Соединение с БД закрыто
+2025-12-03 13:41:42,862 - INFO - Попытка подключения к базе данных...
+2025-12-03 13:41:42,887 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 13:41:42,891 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 13:41:42,892 - INFO - Подключение к БД успешно установлено
+2025-12-03 13:41:59,380 - ERROR - Ошибка формирования отчета: 'station'
+2025-12-03 13:42:43,366 - ERROR - Ошибка формирования отчета: 'station'
+2025-12-03 13:47:28,732 - INFO - Соединение с БД закрыто
+2025-12-03 13:49:51,088 - INFO - Попытка подключения к базе данных...
+2025-12-03 13:49:51,116 - INFO - Успешное подключение к базе данных: station_db
+2025-12-03 13:49:51,120 - INFO - PostgreSQL версия: PostgreSQL 12.5 (Ubuntu 12.5-1.pgdg20.04+1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0, 64-bit
+2025-12-03 13:49:51,120 - INFO - Подключение к БД успешно установлено
+2025-12-03 13:49:55,078 - ERROR - Ошибка формирования отчета: 'station'
+2025-12-03 13:49:58,405 - ERROR - Ошибка формирования отчета: 'station'
+2025-12-03 13:50:26,560 - INFO - Соединение с БД закрыто
